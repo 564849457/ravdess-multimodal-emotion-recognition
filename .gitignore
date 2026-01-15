@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dataset (RAVDESS not included)
+data/
+*.wav
+*.mp4
+
+# Generated features & models
+features/*.csv
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+runs/
+logs/
+
+# Keep sample files if needed
+!features/features_sample.csv
+!features/README.md
+# created by virtualenv automatically
+.venv/Lib
